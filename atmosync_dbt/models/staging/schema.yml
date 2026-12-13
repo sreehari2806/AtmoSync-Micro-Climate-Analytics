@@ -1,3 +1,4 @@
+
 version: 2
 
 models:
@@ -12,5 +13,37 @@ models:
           - not_null
 
       - name: COMMODITY
+        data_tests:
+          - not_null
+
+  - name: spoilage_analysis
+    columns:
+      - name: CONTAINER_ID
+        data_tests:
+          - not_null
+
+      - name: ESTIMATED_HOURS_REMAINING
+        data_tests:
+          - not_null
+
+      - name: SPOILAGE_RISK
+        data_tests:
+          - not_null
+
+  - name: spoilage_route_analysis
+    columns:
+      - name: CONTAINER_ID
+        data_tests:
+          - not_null
+
+      - name: ROUTE_ID
+        data_tests:
+          - not_null
+
+      - name: TRAVEL_FEASIBILITY
+        data_tests:
+          - not_null
+
+      - name: TIME_BUFFER_HOURS
         data_tests:
           - not_null
